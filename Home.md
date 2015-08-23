@@ -36,4 +36,6 @@ Combining these three parts gives us a final url of
  
 This is also explained explicitly in the API documentation for [/configuration](http://www.google.com/url?q=http%3A%2F%2Fdocs.themoviedb.apiary.io%2F%23reference%2Fconfiguration%2Fconfiguration%2Fget%3Fconsole%3D1&sa=D&sntz=1&usg=AFQjCNGAi4SQbRuToHKJAO_F7oS82m09EA).
 
-The main gridview is made with a [RecyclerView](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCEQFjAAahUKEwiZ3dPT_L_HAhWIVxoKHSh9Bss&url=https%3A%2F%2Fdeveloper.android.com%2Freference%2Fandroid%2Fsupport%2Fv7%2Fwidget%2FRecyclerView.html&ei=piPaVZnyBIivaaj6mdgM&usg=AFQjCNGX59895iIU1mqDiO6qNJ-c-_SlGA&sig2=Lvt9WHeA3UhbiMJoKnhCXQ) containing [CardView](https://developer.android.com/training/material/lists-cards.html) elements.
+The main gridview is made with a [RecyclerView](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCEQFjAAahUKEwiZ3dPT_L_HAhWIVxoKHSh9Bss&url=https%3A%2F%2Fdeveloper.android.com%2Freference%2Fandroid%2Fsupport%2Fv7%2Fwidget%2FRecyclerView.html&ei=piPaVZnyBIivaaj6mdgM&usg=AFQjCNGX59895iIU1mqDiO6qNJ-c-_SlGA&sig2=Lvt9WHeA3UhbiMJoKnhCXQ) containing [CardView](https://developer.android.com/training/material/lists-cards.html) elements. The onItemClick functions are inside the ViewHolder class for the adapter instead of on BindView.
+
+To make the RecyclerView adapter handle the Cursor functionality, I am using the following code: https://gist.github.com/quanturium/46541c81aae2a916e31d 
