@@ -1,7 +1,6 @@
 Welcome to the PopularMovies wiki!
-![](https://drive.google.com/file/d/0B9B86M6T4uiaMmQzaFlqbWE3TDg/view?usp=sharing)
 
-![](https://drive.google.com/file/d/0B9B86M6T4uiaSjZEMmhvTFR5R3c/view?usp=sharing)
+![](https://photos-1.dropbox.com/t/2/AAApG3TBtXCx53P6potTp1ye1ywgShKNTkVXHCwgvJ5r5A/12/70166221/png/32x32/1/1440363600/0/2/device-2015-08-23-202840.png/CM3NuiEgAigC/6oSRtQzqtSTFJHpWw3vpZgjyU7oVJ4iBFaN6g1MUDSc?size=1024x768&size_mode=2)![](https://photos-1.dropbox.com/t/2/AABBjZMyY3xWGMRKos20VVh9nhZ_YQLyxQ2g-JVDxuCggQ/12/70166221/png/32x32/1/1440363600/0/2/device-2015-08-23-202918.png/CM3NuiEgAigC/9lf2u3vJWkZt_arQLdMQUG5L72WbNBB5PBDBThQemUw?size=1024x768&size_mode=2)
 
 This is an educational project for the Android Developer Nanodegree by Udacity.
 
